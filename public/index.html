@@ -4,15 +4,17 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Room Preview for HedgeApple: a prototype by Thiago Lelis</title>
-  <meta name="description" content="Upload a photo of your room and see real HedgeApple pieces in it, true to scale. A working prototype." />
+  <meta name="description" content="Upload a photo of your room and place real HedgeApple pieces in it, in 3D and true to scale. A working prototype." />
   <meta property="og:title" content="Room Preview for HedgeApple" />
-  <meta property="og:description" content="See real HedgeApple pieces in your own room, true to scale. A working prototype by Thiago Lelis." />
-  <meta property="og:image" content="og.jpg" />
+  <meta property="og:description" content="Place real HedgeApple pieces in your own room, in 3D and true to scale. A working prototype by Thiago Lelis." />
+  <meta property="og:image" content="https://thiagolelis.github.io/hedgeapple-room-preview/og.jpg" />
+  <meta property="og:url" content="https://thiagolelis.github.io/hedgeapple-room-preview/" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
+  <script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
 </head>
 <body>
   <header class="topbar">
@@ -22,35 +24,25 @@
 
   <section class="hero">
     <h1>See it in your room before it ships.</h1>
-    <p>Upload a photo of your space and place real HedgeApple pieces in it, sized from each product's actual dimensions. Or let it style the room for you.</p>
-    <div class="hero-actions">
-      <label class="btn primary">
-        <input type="file" accept="image/*" class="upload-input" hidden />
-        Upload a photo of your room
-      </label>
-      <button class="btn ghost" data-scroll="studio">Try a sample room</button>
-    </div>
-    <p class="fine">Your photo stays on your device. Nothing is uploaded.</p>
+    <p>Upload a photo of your space and place real HedgeApple pieces in it, in 3D and at their real size. Move them around the floor, turn them, and see them cast shadows. Or let it style the room for you.</p>
   </section>
 
   <main id="studio" class="studio">
     <div class="stage-col">
       <div class="stage" id="stage">
         <img id="roomImg" alt="Your room" draggable="false" />
-        <div class="layer" id="layer"></div>
-        <div class="horizon" id="horizon"><span>eye level</span></div>
+                <div class="horizon" id="horizon"><span>eye level</span></div>
         <div class="scan" id="scan" hidden>
           <div class="scan-line"></div>
           <div class="scan-steps" id="scanSteps"></div>
         </div>
         <div class="toolbar" id="toolbar" hidden>
-          <button data-act="smaller" title="Smaller">−</button>
-          <button data-act="bigger" title="Bigger">+</button>
-          <button data-act="flip" title="Mirror">⇋</button>
+          <button data-act="left" title="Rotate left (Q)">⟲</button>
+          <button data-act="right" title="Rotate right (E)">⟳</button>
           <a data-act="open" target="_blank" rel="noopener" title="View on HedgeApple">View ↗</a>
           <button data-act="remove" title="Remove">✕</button>
         </div>
-        <div class="empty-hint" id="emptyHint">Pick a piece on the right, or press <b>Style this room</b>. Drag pieces to move them: they get smaller as they go further back.</div>
+        <div class="empty-hint" id="emptyHint">Pick a piece on the right, or press <b>Style this room</b>. Drag a piece to move it around the floor; scroll over it (or use ⟲ ⟳) to turn it.</div>
       </div>
 
       <div class="room-bar">
@@ -86,15 +78,15 @@
           <summary>Adjust perspective</summary>
           <label>Eye level <input type="range" id="horizonInput" min="0.15" max="0.75" step="0.005" /></label>
           <label>Camera height <input type="range" id="camInput" min="36" max="78" step="1" /> <output id="camOut"></output></label>
-          <p class="fine">Set the dashed line to the height of the camera lens in the photo. Every piece is then sized from its real dimensions.</p>
+          <label>Lens <input type="range" id="lensInput" min="14" max="50" step="1" /> <output id="lensOut"></output></label>
+          <p class="fine">Set the dashed line to the eye level of the photo. The 3D camera then matches the photo and every piece keeps its real dimensions.</p>
         </details>
         <label class="toggle"><input type="checkbox" id="lightInput" checked /> Match the room's lighting</label>
         <button class="btn primary wide" id="styleBtn">✦ Style this room for me</button>
       </section>
 
       <section class="card catalog">
-        <h3>3 · Pieces</h3>
-        <div class="tabs" id="tabs"></div>
+        <h3>3 · Pieces <span class="pill">3D</span></h3>
         <div class="grid" id="grid"></div>
       </section>
     </aside>
@@ -113,8 +105,8 @@
           <p>Shipping is free on every order, so a sofa that goes back costs freight both ways. Showing the real size and tone up front prevents "it looked different online".</p>
         </div>
         <div>
-          <h4>No 3D models needed</h4>
-          <p>AR tools need a 3D model of every product. This works from the catalog photos you already have, so it covers your whole multi-brand catalog, not a handful of SKUs.</p>
+          <h4>3D from the photos you already have</h4>
+          <p>AR tools need a 3D artist to model every product. Here an image-to-3D model turned the catalog photos into textured 3D models in minutes, scaled to the listed dimensions, so it can cover your whole multi-brand catalog.</p>
         </div>
       </div>
 
@@ -122,18 +114,19 @@
         <div class="box">
           <h4>What's real in this prototype</h4>
           <ul>
-            <li><b>40 real products</b> from your catalog, with live prices and links.</li>
-            <li><b>True-to-scale placement</b> from each product's listed dimensions and the photo's perspective.</li>
-            <li><b>ML background removal</b> turned the catalog photos into placeable cutouts automatically.</li>
-            <li><b>Room reading</b> (palette, light and warmth) and recommendations, computed in the browser.</li>
+            <li><b>3 real products</b> from your catalog, with live prices and links.</li>
+            <li><b>3D models generated by AI</b> from the catalog photos, with real fabric and wood textures, then automatically optimized for the web (about 1 MB each) and scaled to the listed dimensions.</li>
+            <li><b>A 3D camera matched to the photo</b>, so pieces sit on the floor with the right perspective wherever you drag them, and cast shadows.</li>
+            <li><b>Room reading</b> (palette, light and warmth) tints the lighting and drives the recommendations, all in the browser.</li>
           </ul>
         </div>
         <div class="box">
           <h4>What the production version adds</h4>
           <ul>
-            <li><b>Generative relighting</b>: an image-editing model blends each piece into the photo with matching light, shadows and reflections.</li>
-            <li><b>Automatic perspective</b>: a depth model finds the floor and camera height, so nobody touches a slider.</li>
-            <li><b>Whole catalog</b>: a nightly job prepares every new SKU, with a quality check before it goes live.</li>
+            <li><b>Hands-off pipeline</b>: every product page photo goes through image-to-3D automatically, with a quality check before a model goes live.</li>
+            <li><b>Photoreal final image</b>: an image-editing model relights the placed pieces to match the room for the shareable picture.</li>
+            <li><b>Automatic perspective</b>: a depth model finds the floor, walls and camera, so nobody touches a slider and pieces snap against walls.</li>
+            <li><b>Whole catalog</b>: a nightly job converts every new SKU, and the same models power "View in your room" AR on phones.</li>
             <li><b>Built into the store</b>: a "See it in your room" button on product pages, add-all-to-cart, and an A/B test on conversion and returns.</li>
           </ul>
         </div>

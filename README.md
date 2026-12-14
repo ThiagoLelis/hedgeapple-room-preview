@@ -1,8 +1,8 @@
 # Room Preview for HedgeApple
 
-A working prototype: upload a photo of a room and place real HedgeApple pieces in it, sized from each product's listed dimensions.
+A working prototype: upload a photo of a room and place real HedgeApple pieces in it (a sofa and two chairs), in 3D and at their real size. Drag them across the floor, turn them, and they cast shadows on the photo.
 
-Static site, no build step. Everything runs in the browser; uploaded photos never leave the device.
+Static site, no build step (three.js is vendored in `public/vendor/`). Everything runs in the browser; uploaded photos never leave the device.
 
 ## Run locally
 
@@ -12,9 +12,10 @@ python3 -m http.server 8000 -d public
 
 ## How it works
 
-- `public/catalog.json` + `public/products/`: 40 real products, cut out with ML background removal (`tools/build_catalog.py`, rembg `isnet-general-use`) and measured from each product page (`tools/fix_dims.py` picks the height field per category, since vendors disagree on which one it is).
-- Scale (`app.js`, `boxFor`): pinhole camera model. With the eye level at image row `horizon` and the camera `cameraHeightIn` above the floor, a piece standing at row `yb` is `(yb - horizon) * H / cameraHeightIn` pixels per inch tall. Sample rooms are calibrated against objects of known size in each photo.
-- Room read and recommendations (`analyze.js`): k-means palette, wall and floor tone, warmth; products scored on floor contrast, temperature match and palette echo.
+- **Catalog** (`public/catalog.json`, `public/products/`): real products with prices, links and dimensions scraped from each product page (`tools/build_catalog.py`, `tools/fix_dims.py`; vendors disagree on which field is the height, so it is picked per category).
+- **3D models** (`public/models/`): generated from the catalog photos with an image-to-3D service, saved as `build3d/<product-id>.glb`, then made web-sized with `cd tools && npm i && node import3d.mjs <product-id>` (glTF-Transform: ~50k triangles, 1024px WebP textures, quantized, ~1.2 MB). At load time the app centres each model, puts it on the floor and scales it to the listed size.
+- **Camera matched to the photo** (`app.js`, `setupCamera`): a three.js camera at the lens height, pitched so the horizon lands on the photo's eye level, with a 35mm-equivalent focal length. The floor is an invisible shadow catcher; pieces are dragged by raycasting onto it. Sample rooms are calibrated in `rooms.js` against objects of known size in each photo.
+- **Room read** (`analyze.js`): k-means palette, wall and floor tone and warmth, which tint the lights and drive the recommendations.
 
 ## Sample photo credits
 

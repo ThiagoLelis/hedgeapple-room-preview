@@ -40,16 +40,10 @@ h1, h2, h3, h4 { margin: 0; }
 
 .stage { position: relative; width: 100%; margin: 0 auto; border-radius: 14px; overflow: hidden; background: #ddd; box-shadow: 0 10px 40px rgba(0,0,0,.12); user-select: none; touch-action: none; }
 .stage > img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.layer { position: absolute; inset: 0; }
-.item { position: absolute; cursor: grab; touch-action: none; }
-.stage.dragging .item { cursor: grabbing; }
-.item img { width: 100%; height: 100%; display: block; position: relative; pointer-events: none; }
-.item .shadow { position: absolute; left: -12%; right: -12%; bottom: -7%; height: 18%; border-radius: 50%; background: radial-gradient(closest-side, rgba(0,0,0,.3), rgba(0,0,0,0)); filter: blur(4px); }
-.item .contact { position: absolute; left: 2%; right: 2%; bottom: -2.5%; height: 7%; border-radius: 50%; background: radial-gradient(closest-side, rgba(0,0,0,.55), rgba(0,0,0,0)); filter: blur(2px); }
-.item.selected { outline: 1.5px dashed rgba(255,255,255,.95); outline-offset: 4px; }
-.item.pop { animation: pop .45s cubic-bezier(.2,1.4,.4,1); }
+.stage canvas.gl { position: absolute; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; transition: opacity .15s; }
+.stage.dragging canvas.gl { cursor: grabbing !important; }
 @keyframes pop { from { opacity: 0; transform: translateY(-14px) scale(.96); } to { opacity: 1; transform: none; } }
-.stage.before .layer, .stage.before .toolbar { opacity: 0; }
+.stage.before canvas.gl, .stage.before .toolbar { opacity: 0; }
 
 .horizon { position: absolute; left: 0; right: 0; border-top: 2px dashed rgba(255,255,255,.9); opacity: 0; pointer-events: none; transition: opacity .2s; box-shadow: 0 0 0 1px rgba(0,0,0,.15); }
 .horizon.show { opacity: 1; }
@@ -104,7 +98,7 @@ h1, h2, h3, h4 { margin: 0; }
 .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; max-height: 640px; overflow-y: auto; padding-right: 2px; }
 .product { text-align: left; border: 1px solid var(--line); background: #fff; border-radius: 12px; padding: 8px; cursor: pointer; font: inherit; color: inherit; transition: .15s; }
 .product:hover { border-color: var(--accent); box-shadow: 0 4px 16px rgba(0,0,0,.08); transform: translateY(-1px); }
-.product .ph { aspect-ratio: 1; background: #f6f3ee; border-radius: 8px; display: flex; align-items: center; justify-content: center; padding: 8px; }
+.product .ph { position: relative;  aspect-ratio: 1; background: #f6f3ee; border-radius: 8px; display: flex; align-items: center; justify-content: center; padding: 8px; }
 .product .ph img { max-width: 100%; max-height: 100%; }
 .product .meta { padding: 6px 2px 0; }
 .product .vendor { font-size: 10px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
@@ -152,3 +146,6 @@ dialog form { margin-top: 14px; text-align: right; }
   .tag { display: none; }
   .hero { padding: 36px 18px 26px; }
 }
+
+.badge3d { position: absolute; top: 6px; left: 6px; font: 600 10px var(--sans); letter-spacing: .04em; background: var(--ink); color: #fff; border-radius: 99px; padding: 2px 7px; }
+.calibrate output { font-size: 12px; color: var(--muted); }
