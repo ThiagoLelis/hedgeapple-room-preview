@@ -452,7 +452,7 @@ canvas.addEventListener("wheel", (e) => {
   if (!item) return;
   e.preventDefault();
   state.selected = item.uid;
-  item.yaw += Math.sign(e.deltaY) * 7.5;
+  item.yaw += Math.sign(e.deltaY) * 2.5;
   place(item);
   renderItems();
 }, { passive: false });
@@ -460,8 +460,8 @@ canvas.addEventListener("wheel", (e) => {
 function toolbarAction(act) {
   const item = state.items.find((i) => i.uid === state.selected);
   if (!item) return;
-  if (act === "left") item.yaw += 15;
-  if (act === "right") item.yaw -= 15;
+  if (act === "left") item.yaw += 5;
+  if (act === "right") item.yaw -= 5;
   if (act === "remove") removeItem(item);
   else place(item);
   renderItems();
@@ -499,7 +499,7 @@ function shareLink() {
     return;
   }
   const items = state.items
-    .map((i) => [i.p.id, i.x.toFixed(2), i.z.toFixed(2), Math.round(i.yaw)].join("~"))
+    .map((i) => [i.p.id, i.x.toFixed(2), i.z.toFixed(2), +i.yaw.toFixed(1)].join("~"))
     .join(",");
   const url = `${location.origin}${location.pathname}#room=${state.room.id}&items=${items}`;
   navigator.clipboard.writeText(url).then(
