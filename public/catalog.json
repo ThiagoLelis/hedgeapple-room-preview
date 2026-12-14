@@ -1,0 +1,802 @@
+[
+ {
+  "id": "farley-sofa",
+  "name": "Farley Sofa",
+  "vendor": "Four Hands",
+  "price": 3499.0,
+  "category": "Sofa",
+  "url": "https://hedgeapple.com/catalog/farley-sofa_1347349",
+  "image": "products/farley-sofa.webp",
+  "aspect": 3.1532,
+  "tone": "#3e2f28",
+  "dims": {
+   "w": 106.0,
+   "h": 32.0,
+   "d": 35.0
+  },
+  "color": "Conroe Cigar",
+  "material": "Top Grain Leather, Poplar Plywood, 100% Polyester",
+  "heightIn": 32.0,
+  "widthIn": 106.0
+ },
+ {
+  "id": "zadie-sofa",
+  "name": "Zadie Sofa",
+  "vendor": "Four Hands",
+  "price": 4599.0,
+  "category": "Sofa",
+  "url": "https://hedgeapple.com/catalog/zadie-sofa_1373866",
+  "image": "products/zadie-sofa.webp",
+  "aspect": 2.029,
+  "tone": "#c8bfb2",
+  "dims": {
+   "w": 87.75,
+   "h": 34.25,
+   "d": 46.0
+  },
+  "color": "Newcastle Natural",
+  "material": "",
+  "heightIn": 34.25,
+  "widthIn": 87.75
+ },
+ {
+  "id": "otis-sofa",
+  "name": "Otis Sofa",
+  "vendor": "Four Hands",
+  "price": 2699.0,
+  "category": "Sofa",
+  "url": "https://hedgeapple.com/catalog/otis-sofa_1180296",
+  "image": "products/otis-sofa.webp",
+  "aspect": 2.5271,
+  "tone": "#6d645c",
+  "dims": {
+   "w": 97.0,
+   "h": 32.0,
+   "d": 37.5
+  },
+  "color": "Arden Charcoal, Distressed Natural",
+  "material": "",
+  "heightIn": 32.0,
+  "widthIn": 97.0
+ },
+ {
+  "id": "jake-leather-sofa",
+  "name": "Jake Leather Sofa",
+  "vendor": "Hydeline",
+  "price": 1699.0,
+  "category": "Sofa",
+  "url": "https://hedgeapple.com/catalog/jake-leather-sofa_1529242",
+  "image": "products/jake-leather-sofa.webp",
+  "aspect": 2.0115,
+  "tone": "#683729",
+  "dims": {
+   "w": 38.0,
+   "h": 35.0,
+   "d": 84.0
+  },
+  "color": "Brandy",
+  "material": "Leather, PU Leather, Solid Hardwood Kiln Dried",
+  "heightIn": 35.0,
+  "widthIn": 84.0
+ },
+ {
+  "id": "larkin-sofa",
+  "name": "Larkin Sofa",
+  "vendor": "Four Hands",
+  "price": 6399.0,
+  "category": "Sofa",
+  "url": "https://hedgeapple.com/catalog/larkin-sofa_1031021",
+  "image": "products/larkin-sofa.webp",
+  "aspect": 1.9718,
+  "tone": "#6e4f47",
+  "dims": {
+   "w": 88.0,
+   "h": 35.0,
+   "d": 40.0
+  },
+  "color": "Cigar, Antique Oak, Antique Brass Nailhead",
+  "material": "Top Grain Leather, Solid Ash, Iron",
+  "heightIn": 35.0,
+  "widthIn": 88.0
+ },
+ {
+  "id": "lou-performance-velvet-sofa",
+  "name": "Lou Performance Velvet Sofa",
+  "vendor": "TOV Furniture",
+  "price": 1499.0,
+  "category": "Sofa",
+  "url": "https://hedgeapple.com/catalog/lou-performance-velvet-sofa_1437963",
+  "image": "products/lou-performance-velvet-sofa.webp",
+  "aspect": 2.2222,
+  "tone": "#8f7755",
+  "dims": {
+   "w": 91.3,
+   "h": 26.6,
+   "d": 37.0
+  },
+  "color": "Cafe Au Lait",
+  "material": "Plywood, Velvet",
+  "heightIn": 26.6,
+  "widthIn": 91.3
+ },
+ {
+  "id": "cali-modular-sofa",
+  "name": "Cali Modular Sofa",
+  "vendor": "TOV Furniture",
+  "price": 2699.0,
+  "category": "Sofa",
+  "url": "https://hedgeapple.com/catalog/cali-modular-sofa_1311704",
+  "image": "products/cali-modular-sofa.webp",
+  "aspect": 2.5,
+  "tone": "#6c4f38",
+  "dims": {
+   "w": 120.0,
+   "h": 34.68,
+   "d": 40.5
+  },
+  "color": "Brown",
+  "material": "Leather, Wood",
+  "heightIn": 34.68,
+  "widthIn": 120.0
+ },
+ {
+  "id": "tiani-sofa",
+  "name": "Tiani Sofa",
+  "vendor": "Four Hands",
+  "price": 1699.0,
+  "category": "Sofa",
+  "url": "https://hedgeapple.com/catalog/tiani-sofa_1518739",
+  "image": "products/tiani-sofa.webp",
+  "aspect": 2.0231,
+  "tone": "#5f5047",
+  "dims": {
+   "w": 76.0,
+   "h": 38.0,
+   "d": 33.0
+  },
+  "color": "Savoy Coffee, Almond",
+  "material": "",
+  "heightIn": 38.0,
+  "widthIn": 76.0
+ },
+ {
+  "id": "dexter-chair",
+  "name": "Dexter Chair",
+  "vendor": "Four Hands",
+  "price": 999.0,
+  "category": "Accent chair",
+  "url": "https://hedgeapple.com/catalog/dexter-chair_1252131",
+  "image": "products/dexter-chair.webp",
+  "aspect": 0.9371,
+  "tone": "#e0d7c8",
+  "dims": {
+   "w": 29.25,
+   "h": 28.75,
+   "d": 30.75
+  },
+  "color": "Gibson White, Light Honey Nettlewood",
+  "material": "",
+  "heightIn": 28.75,
+  "widthIn": 30.75
+ },
+ {
+  "id": "porta-swivel-chair",
+  "name": "Porta Swivel Chair",
+  "vendor": "Surya",
+  "price": 3465.0,
+  "category": "Accent chair",
+  "url": "https://hedgeapple.com/catalog/porta-swivel-chair_1489215",
+  "image": "products/porta-swivel-chair.webp",
+  "aspect": 1.1076,
+  "tone": "#a29283",
+  "dims": {
+   "w": 37.8,
+   "h": 27.76,
+   "d": 35.8
+  },
+  "color": "",
+  "material": "Sunbrella, Acrylic, Aluminum, Quick Dry Foam Outdoor safe Yes",
+  "heightIn": 27.76,
+  "widthIn": 37.8
+ },
+ {
+  "id": "florence-accent-chair",
+  "name": "Florence Accent Chair",
+  "vendor": "TOV Furniture",
+  "price": 679.0,
+  "category": "Accent chair",
+  "url": "https://hedgeapple.com/catalog/florence-accent-chair_1534091",
+  "image": "products/florence-accent-chair.webp",
+  "aspect": 1.1272,
+  "tone": "#9aa3ae",
+  "dims": {
+   "w": 31.9,
+   "h": 27.8,
+   "d": 30.2
+  },
+  "color": "Blue",
+  "material": "Linen, Plywood, Wood",
+  "heightIn": 27.8,
+  "widthIn": 31.9
+ },
+ {
+  "id": "jake-leather-chair",
+  "name": "Jake Leather Chair",
+  "vendor": "Hydeline",
+  "price": 1199.0,
+  "category": "Accent chair",
+  "url": "https://hedgeapple.com/catalog/jake-leather-chair_1529240",
+  "image": "products/jake-leather-chair.webp",
+  "aspect": 1.2132,
+  "tone": "#774333",
+  "dims": {
+   "w": 38.0,
+   "h": 35.0,
+   "d": 42.0
+  },
+  "color": "Brandy",
+  "material": "Leather, PU Leather, Solid Hardwood Kiln Dried",
+  "heightIn": 35.0,
+  "widthIn": 42.0
+ },
+ {
+  "id": "suerte-chair",
+  "name": "Suerte Chair",
+  "vendor": "Four Hands",
+  "price": 1299.0,
+  "category": "Accent chair",
+  "url": "https://hedgeapple.com/catalog/suerte-chair_1252204",
+  "image": "products/suerte-chair.webp",
+  "aspect": 1.1532,
+  "tone": "#b9ab9d",
+  "dims": {
+   "w": 35.0,
+   "h": 31.0,
+   "d": 33.5
+  },
+  "color": "Knoll Sand",
+  "material": "",
+  "heightIn": 31.0,
+  "widthIn": 35.0
+ },
+ {
+  "id": "daniella-accent-chair",
+  "name": "Daniella Accent Chair",
+  "vendor": "Surya",
+  "price": 1735.0,
+  "category": "Accent chair",
+  "url": "https://hedgeapple.com/catalog/daniella-accent-chair_1489226",
+  "image": "products/daniella-accent-chair.webp",
+  "aspect": 0.9157,
+  "tone": "#afada8",
+  "dims": {
+   "w": 32.7,
+   "h": 27.6,
+   "d": 30.9
+  },
+  "color": "Gray",
+  "material": "Sunbrella, Acrylic, Aluminum, Quick Dry Foam Outdoor safe Yes",
+  "heightIn": 27.6,
+  "widthIn": 32.7
+ },
+ {
+  "id": "austin-velvet-swivel-chair",
+  "name": "Austin Velvet Swivel Chair",
+  "vendor": "TOV Furniture",
+  "price": 699.0,
+  "category": "Accent chair",
+  "url": "https://hedgeapple.com/catalog/austin-velvet-swivel-chair_1505642",
+  "image": "products/austin-velvet-swivel-chair.webp",
+  "aspect": 0.8986,
+  "tone": "#364246",
+  "dims": {
+   "w": 28.5,
+   "h": 29.3,
+   "d": 29.0
+  },
+  "color": "Dark Teal",
+  "material": "Fabric, Plywood, Stainless Steel",
+  "heightIn": 29.3,
+  "widthIn": 29.0
+ },
+ {
+  "id": "sully-chair",
+  "name": "Sully Chair",
+  "vendor": "Four Hands",
+  "price": 1199.0,
+  "category": "Accent chair",
+  "url": "https://hedgeapple.com/catalog/sully-chair_1347549",
+  "image": "products/sully-chair.webp",
+  "aspect": 1.0638,
+  "tone": "#1d1d20",
+  "dims": {
+   "w": 30.5,
+   "h": 31.0,
+   "d": 30.5
+  },
+  "color": "Monte Navy",
+  "material": "",
+  "heightIn": 31.0,
+  "widthIn": 30.5
+ },
+ {
+  "id": "delpha-occasional-chair",
+  "name": "Delpha Occasional Chair",
+  "vendor": "Arch & Plane",
+  "price": 1495.0,
+  "category": "Accent chair",
+  "url": "https://hedgeapple.com/catalog/delpha-occasional-chair_1508000",
+  "image": "products/delpha-occasional-chair.webp",
+  "aspect": 0.9457,
+  "tone": "#dbc1b1",
+  "dims": {
+   "w": 27.5,
+   "h": 32.5,
+   "d": 33.5
+  },
+  "color": "",
+  "material": "Chenille Fabric, Mindi Wood",
+  "heightIn": 32.5,
+  "widthIn": 33.5
+ },
+ {
+  "id": "brinton-square-coffee-table",
+  "name": "Brinton Square Coffee Table",
+  "vendor": "Four Hands",
+  "price": 2299.0,
+  "category": "Coffee table",
+  "url": "https://hedgeapple.com/catalog/brinton-square-coffee-table_1373614",
+  "image": "products/brinton-square-coffee-table.webp",
+  "aspect": 2.8112,
+  "tone": "#866f59",
+  "dims": {
+   "w": 42.0,
+   "h": 42.0,
+   "d": 16.0
+  },
+  "color": "Distressed Iron, Rustic Oak Veneer, Smoked Oak Veneer",
+  "material": "",
+  "heightIn": 16.0,
+  "widthIn": 42.0
+ },
+ {
+  "id": "harrington-coffee-table",
+  "name": "Harrington Coffee Table",
+  "vendor": "Moe's Home Collection",
+  "price": 1249.0,
+  "category": "Coffee table",
+  "url": "https://hedgeapple.com/catalog/harrington-coffee-table_1363841",
+  "image": "products/harrington-coffee-table.webp",
+  "aspect": 1.4583,
+  "tone": "#cfb390",
+  "dims": {
+   "w": 39.5,
+   "h": 16.5,
+   "d": 39.5
+  },
+  "color": "Natural",
+  "material": "",
+  "heightIn": 16.5,
+  "widthIn": 39.5
+ },
+ {
+  "id": "ona-coffee-table",
+  "name": "Ona Coffee Table",
+  "vendor": "Four Hands",
+  "price": 2099.0,
+  "category": "Coffee table",
+  "url": "https://hedgeapple.com/catalog/ona-coffee-table_1507396",
+  "image": "products/ona-coffee-table.webp",
+  "aspect": 2.0349,
+  "tone": "#6b523a",
+  "dims": {
+   "w": 48.5,
+   "h": 48.5,
+   "d": 15.5
+  },
+  "color": "Amber Mindi Veneer",
+  "material": "Mindi Veneer, Solid Mindi",
+  "heightIn": 15.5,
+  "widthIn": 48.5
+ },
+ {
+  "id": "kenneth-coffee-table",
+  "name": "Kenneth Coffee Table",
+  "vendor": "Four Hands",
+  "price": 1999.0,
+  "category": "Coffee table",
+  "url": "https://hedgeapple.com/catalog/kenneth-coffee-table_1347414",
+  "image": "products/kenneth-coffee-table.webp",
+  "aspect": 2.5735,
+  "tone": "#826752",
+  "dims": {
+   "w": 55.0,
+   "h": 16.0,
+   "d": 31.0
+  },
+  "color": "",
+  "material": "Solid Marble, Solid Oak",
+  "heightIn": 16.0,
+  "widthIn": 55.0
+ },
+ {
+  "id": "madura-coffee-table",
+  "name": "Madura Coffee Table",
+  "vendor": "Four Hands",
+  "price": 1049.0,
+  "category": "Coffee table",
+  "url": "https://hedgeapple.com/catalog/madura-coffee-table_1229005",
+  "image": "products/madura-coffee-table.webp",
+  "aspect": 1.5695,
+  "tone": "#3c3c3c",
+  "dims": {
+   "w": 36.0,
+   "h": 15.5,
+   "d": 36.0
+  },
+  "color": "",
+  "material": "",
+  "heightIn": 15.5,
+  "widthIn": 36.0
+ },
+ {
+  "id": "sante-coffee-table",
+  "name": "Sante Coffee Table",
+  "vendor": "Four Hands",
+  "price": 1499.0,
+  "category": "Coffee table",
+  "url": "https://hedgeapple.com/catalog/sante-coffee-table_1277725",
+  "image": "products/sante-coffee-table.webp",
+  "aspect": 2.0115,
+  "tone": "#2a2828",
+  "dims": {
+   "w": 36.0,
+   "h": 15.25,
+   "d": 36.0
+  },
+  "color": "",
+  "material": "",
+  "heightIn": 15.25,
+  "widthIn": 36.0
+ },
+ {
+  "id": "posie-floor-lamp",
+  "name": "Posie Floor Lamp",
+  "vendor": "Four Hands",
+  "price": 599.0,
+  "category": "Floor lamp",
+  "url": "https://hedgeapple.com/catalog/posie-floor-lamp_1483170",
+  "image": "products/posie-floor-lamp.webp",
+  "aspect": 0.2786,
+  "tone": "#bba082",
+  "dims": {
+   "w": 14.25,
+   "h": 50.0,
+   "d": 14.25
+  },
+  "color": "",
+  "material": "Ceramic, Brass Switch type 3WAY Rotary Wattage 9W",
+  "heightIn": 50.0,
+  "widthIn": 14.25
+ },
+ {
+  "id": "halora-accent-floor-lamp",
+  "name": "Halora Accent Floor Lamp",
+  "vendor": "Surya",
+  "price": 635.0,
+  "category": "Floor lamp",
+  "url": "https://hedgeapple.com/catalog/halora-accent-floor-lamp_1523873",
+  "image": "products/halora-accent-floor-lamp.webp",
+  "aspect": 0.2086,
+  "tone": "#968975",
+  "dims": {
+   "w": 11.0,
+   "h": 68.0,
+   "d": 11.0
+  },
+  "color": "Gold, Wheat, Translucent, White",
+  "material": "",
+  "heightIn": 68.0,
+  "widthIn": 11.0
+ },
+ {
+  "id": "alford-floor-lamp",
+  "name": "Alford Floor Lamp",
+  "vendor": "Arch & Plane",
+  "price": 767.0,
+  "category": "Floor lamp",
+  "url": "https://hedgeapple.com/catalog/alford-floor-lamp_1480294",
+  "image": "products/alford-floor-lamp.webp",
+  "aspect": 0.2971,
+  "tone": "#cbb8a4",
+  "dims": {
+   "w": 20.0,
+   "h": 64.0,
+   "d": 20.0
+  },
+  "color": "",
+  "material": "Mango Wood, Raw Silk Shade",
+  "heightIn": 64.0,
+  "widthIn": 20.0
+ },
+ {
+  "id": "nessa-floor-lamp",
+  "name": "Nessa Floor Lamp",
+  "vendor": "Four Hands",
+  "price": 1199.0,
+  "category": "Floor lamp",
+  "url": "https://hedgeapple.com/catalog/nessa-floor-lamp_1483157",
+  "image": "products/nessa-floor-lamp.webp",
+  "aspect": 0.3671,
+  "tone": "#a58b69",
+  "dims": {
+   "w": 24.0,
+   "h": 65.5,
+   "d": 24.0
+  },
+  "color": "",
+  "material": "Iron, Rush Switch type 3WAY Rotary Wattage 9W",
+  "heightIn": 65.5,
+  "widthIn": 24.0
+ },
+ {
+  "id": "max-floor-lamp",
+  "name": "Max Floor Lamp",
+  "vendor": "Noir",
+  "price": 1239.0,
+  "category": "Floor lamp",
+  "url": "https://hedgeapple.com/catalog/max-floor-lamp_1403369",
+  "image": "products/max-floor-lamp.webp",
+  "aspect": 0.1729,
+  "tone": "#372b21",
+  "dims": {
+   "w": 12.0,
+   "h": 64.0,
+   "d": 12.0
+  },
+  "color": "",
+  "material": "Industrial Steel and Frosted Globe Number of bulbs 1 Ul certified Yes Wattage 40W",
+  "heightIn": 64.0,
+  "widthIn": 12.0
+ },
+ {
+  "id": "archibald-floor-lamp",
+  "name": "Archibald Floor Lamp",
+  "vendor": "Arch & Plane",
+  "price": 650.0,
+  "category": "Floor lamp",
+  "url": "https://hedgeapple.com/catalog/archibald-floor-lamp_1508228",
+  "image": "products/archibald-floor-lamp.webp",
+  "aspect": 0.3229,
+  "tone": "#9c8170",
+  "dims": {
+   "w": 19.7,
+   "h": 62.0,
+   "d": 19.7
+  },
+  "color": "",
+  "material": "",
+  "heightIn": 62.0,
+  "widthIn": 19.7
+ },
+ {
+  "id": "zuma-console",
+  "name": "Zuma Console",
+  "vendor": "Four Hands",
+  "price": 1249.0,
+  "category": "Console",
+  "url": "https://hedgeapple.com/catalog/zuma-console_1277740",
+  "image": "products/zuma-console.webp",
+  "aspect": 1.6166,
+  "tone": "#b29473",
+  "dims": {
+   "w": 55.0,
+   "h": 30.0,
+   "d": 15.75
+  },
+  "color": "Dune Ash, Gunmetal, Natural Paper Cord",
+  "material": "Solid Ash, Rush",
+  "heightIn": 30.0,
+  "widthIn": 55.0
+ },
+ {
+  "id": "arturo-console-table",
+  "name": "Arturo Console Table",
+  "vendor": "Four Hands",
+  "price": 1499.0,
+  "category": "Console",
+  "url": "https://hedgeapple.com/catalog/arturo-console-table_1347292",
+  "image": "products/arturo-console-table.webp",
+  "aspect": 2.4221,
+  "tone": "#73513a",
+  "dims": {
+   "w": 78.0,
+   "h": 31.5,
+   "d": 18.0
+  },
+  "color": "",
+  "material": "Walnut Veneer, Solid Walnut",
+  "heightIn": 31.5,
+  "widthIn": 78.0
+ },
+ {
+  "id": "maly-console-table",
+  "name": "Maly Console Table",
+  "vendor": "Four Hands",
+  "price": 1399.0,
+  "category": "Console",
+  "url": "https://hedgeapple.com/catalog/maly-console-table_1499138",
+  "image": "products/maly-console-table.webp",
+  "aspect": 1.9126,
+  "tone": "#2d2825",
+  "dims": {
+   "w": 70.0,
+   "h": 16.0,
+   "d": 31.0
+  },
+  "color": "Coffee Iron, Espresso Oak Veneer",
+  "material": "",
+  "heightIn": 31.0,
+  "widthIn": 70.0
+ },
+ {
+  "id": "shevall-sideboard",
+  "name": "Shevall Sideboard",
+  "vendor": "Four Hands",
+  "price": 2999.0,
+  "category": "Sideboard",
+  "url": "https://hedgeapple.com/catalog/shevall-sideboard_1507415",
+  "image": "products/shevall-sideboard.webp",
+  "aspect": 1.9499,
+  "tone": "#2d292a",
+  "dims": {
+   "w": 82.0,
+   "h": 22.0,
+   "d": 31.5
+  },
+  "color": "Black Wash, Carved Black Mango",
+  "material": "Solid Mango",
+  "heightIn": 31.5,
+  "widthIn": 82.0
+ },
+ {
+  "id": "shep-end-table",
+  "name": "Shep End Table",
+  "vendor": "Four Hands",
+  "price": 1149.0,
+  "category": "Side table",
+  "url": "https://hedgeapple.com/catalog/shep-end-table_1251854",
+  "image": "products/shep-end-table.webp",
+  "aspect": 0.96,
+  "tone": "#282320",
+  "dims": {
+   "w": 18.75,
+   "h": 17.75,
+   "d": 15.0
+  },
+  "color": "",
+  "material": "Petrified Wood, Stainless Steel",
+  "heightIn": 17.75,
+  "widthIn": 18.75
+ },
+ {
+  "id": "kelden-end-table",
+  "name": "Kelden End Table",
+  "vendor": "Four Hands",
+  "price": 649.0,
+  "category": "Side table",
+  "url": "https://hedgeapple.com/catalog/kelden-end-table_1277049",
+  "image": "products/kelden-end-table.webp",
+  "aspect": 1.1785,
+  "tone": "#686152",
+  "dims": {
+   "w": 22.0,
+   "h": 17.0,
+   "d": 22.0
+  },
+  "color": "",
+  "material": "Aluminum",
+  "heightIn": 17.0,
+  "widthIn": 22.0
+ },
+ {
+  "id": "grayson-side-table",
+  "name": "Grayson Side Table",
+  "vendor": "Arch & Plane",
+  "price": 583.01,
+  "category": "Side table",
+  "url": "https://hedgeapple.com/catalog/grayson-side-table_1527368",
+  "image": "products/grayson-side-table.webp",
+  "aspect": 0.8357,
+  "tone": "#6d5745",
+  "dims": {
+   "w": 19.69,
+   "h": 21.65,
+   "d": 19.69
+  },
+  "color": "",
+  "material": "Bidasar Marble, Mango Wood Warranty 1 years",
+  "heightIn": 21.65,
+  "widthIn": 19.69
+ },
+ {
+  "id": "aliza-end-table",
+  "name": "Aliza End Table",
+  "vendor": "Four Hands",
+  "price": 584.35,
+  "category": "Side table",
+  "url": "https://hedgeapple.com/catalog/aliza-end-table_1079301",
+  "image": "products/aliza-end-table.webp",
+  "aspect": 0.8371,
+  "tone": "#494b4f",
+  "dims": {
+   "w": 15.5,
+   "h": 17.0,
+   "d": 15.5
+  },
+  "color": "",
+  "material": "Solid Pine",
+  "heightIn": 17.0,
+  "widthIn": 15.5
+ },
+ {
+  "id": "bilbury-oval-ottoman",
+  "name": "Bilbury Oval Ottoman",
+  "vendor": "Four Hands",
+  "price": 699.0,
+  "category": "Ottoman",
+  "url": "https://hedgeapple.com/catalog/bilbury-oval-ottoman_1529675",
+  "image": "products/bilbury-oval-ottoman.webp",
+  "aspect": 1.2727,
+  "tone": "#664a35",
+  "dims": {
+   "w": 27.0,
+   "h": 18.5,
+   "d": 18.5
+  },
+  "color": "Amber Shearling, Terra Brown Parawood",
+  "material": "Shearling, Solid Parawood",
+  "heightIn": 18.5,
+  "widthIn": 27.0
+ },
+ {
+  "id": "edwyn-large-ottoman",
+  "name": "Edwyn Large Ottoman",
+  "vendor": "Four Hands",
+  "price": 949.0,
+  "category": "Ottoman",
+  "url": "https://hedgeapple.com/catalog/edwyn-large-ottoman_1228425",
+  "image": "products/edwyn-large-ottoman.webp",
+  "aspect": 1.7073,
+  "tone": "#bdb8b3",
+  "dims": {
+   "w": 39.0,
+   "h": 16.25,
+   "d": 39.0
+  },
+  "color": "Gibson Wheat, Vintage Sienna",
+  "material": "",
+  "heightIn": 16.25,
+  "widthIn": 39.0
+ },
+ {
+  "id": "joey-ottoman",
+  "name": "Joey Ottoman",
+  "vendor": "Four Hands",
+  "price": 699.0,
+  "category": "Ottoman",
+  "url": "https://hedgeapple.com/catalog/joey-ottoman_1518647",
+  "image": "products/joey-ottoman.webp",
+  "aspect": 1.1146,
+  "tone": "#755843",
+  "dims": {
+   "w": 17.0,
+   "h": 17.0,
+   "d": 16.5
+  },
+  "color": "Amber Shearling, Hammered Black",
+  "material": "Shearling, Iron",
+  "heightIn": 17.0,
+  "widthIn": 17.0
+ }
+]
